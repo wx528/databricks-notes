@@ -3,7 +3,7 @@
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC # 小实验：从 CSV 文件建表（read_files）
+# MAGIC # 第一课：从 CSV 文件建表（read_files）
 # MAGIC
 # MAGIC 目标：在 Unity Catalog 的卷（Volume）里放一个 CSV 文件，用 `read_files` 读出来并建表，然后观察三个现象：
 # MAGIC
